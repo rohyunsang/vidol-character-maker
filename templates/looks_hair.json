@@ -1,0 +1,51 @@
+{
+ "acc": {
+  "HairAccPin": [
+   0.863,
+   0.624,
+   0.178
+  ],
+  "HairAccIn": [
+   0.694,
+   0.138,
+   0.195
+  ],
+  "HairAcc": [
+   0.045,
+   0.037,
+   0.05
+  ],
+  "HairAccLine": [
+   0.144,
+   0.02,
+   0.033
+  ]
+ },
+ "acc_params": {
+  "HairAccIn": {
+   "ShadeTint": [
+    0.82,
+    0.7,
+    0.74
+   ]
+  },
+  "HairX": {
+   "HairUseBase": 0.0,
+   "HairRefLum": 0.8
+  }
+ },
+ "hair_tex": "Saved/research24/exp/R10-R24c91/T_HairTip.png",
+ "tip_by_uv": 0.0,
+ "spec": 0.0,
+ "hair_params": {
+  "StrandToneAmt": 0.0
+ },
+ "shade_tint": [
+  0.86,
+  0.72,
+  0.78
+ ],
+ "brow": {
+  "BrowThrough": 0.0
+ }
+}

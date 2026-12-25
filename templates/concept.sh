@@ -1,0 +1,10 @@
+# concept text of Soi (build R24c91); read by Tools/r24/E_gen.sh (skill vidol-character-maker, step 1)
+WHO="An original anime virtual idol, an adult woman about 21, 6.5 heads tall, slim, slim neck"
+AGE="Adult, about 21 years old, 6.5 heads tall, slim neck."
+HAIR="strawberry-pink hair pulled up smoothly into one single high ponytail at the top back of the head, tied with one black ribbon bow; the ponytail is five or six large smooth tapered clumps that hang straight down behind the back to the waist and turn coral-peach at the tips; side-swept bangs parted slightly on her left in five large pointed clumps that stop above the eyebrows; two slim pointed sidelocks in front of the ears that end at the jaw"
+ACC="A small gold star-shaped hairpin on the hair above her left temple"
+EYES="large round amber-gold eyes with a lighter honey-yellow lower half, a clearly separated dark-brown pupil and two small white highlights, thin reddish-pink eyebrows"
+OUTFIT="a modern marching-band stage look: a cropped black marching jacket (soft charcoal black, about #2E2D38) that ends at the waist, buttoned closed, with an ivory stand-up collar with a gold edge, ivory cuffs with a gold line, long sleeves, two vertical rows of four round gold buttons on the chest and one thin gold line along each shoulder seam; a high-waisted ivory pleated skirt with wide clean pleats and one black and one gold line near the hem, just above mid-thigh length; black thigh-high socks; black high-top sneakers with gold accents and thick ivory soles"
+BACK="the single high ponytail with its black ribbon bow hanging down the middle of the back, the back of the cropped black jacket and the ivory pleated skirt"
+LEFT="her left side faces the viewer, so the gold star hairpin above her left temple and the side view of the high ponytail are visible"
+BALD="no hair at all, no ponytail, no ribbon bow, no hairpin"
